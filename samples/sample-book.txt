@@ -1,0 +1,31 @@
+SAMPLE VOCABULARY BOOK (test file written for this app - not from a real book)
+
+Level A1
+
+apple /ˈæpl/ noun a round fruit with red, green or yellow skin.
+I eat an apple every day.
+
+book /bʊk/ noun a set of printed pages fixed inside a cover.
+She is reading a book about animals.
+
+house /haʊs/ noun a building where people live.
+Their house has a small garden.
+
+Level A2
+
+borrow /ˈbɒrəʊ/ verb to take something from someone and give it back later.
+Can I borrow your pen, please?
+
+crowded /ˈkraʊdɪd/ adj full of people.
+The bus was very crowded this morning.
+
+journey /ˈdʒɜːni/ noun the act of travelling from one place to another.
+The journey took two hours.
+
+Level B1
+
+achieve /əˈtʃiːv/ verb to succeed in doing something good after trying hard.
+She worked hard to achieve her goal.
+
+reliable /rɪˈlaɪəbl/ adj able to be trusted to do what you expect.
+He is a reliable friend.
